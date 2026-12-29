@@ -104,41 +104,69 @@ def match_candidate_to_job(
         + project_score * 0.05
     )
 
-    strengths = skill_result["matched_required_skills"]
-    gaps = skill_result["missing_required_skills"]
-
     return {
         "match_score": round(final_score, 2),
-        "required_skill_score": skill_result["required_skill_score"],
-        "preferred_skill_score": skill_result["preferred_skill_score"],
+
+        "required_skill_score":
+            skill_result["required_skill_score"],
+
+        "preferred_skill_score":
+            skill_result["preferred_skill_score"],
+
         "experience_score": experience_score,
         "education_score": education_score,
         "project_score": project_score,
-        "matched_required_skills": strengths,
-        "missing_required_skills": gaps,
+
+        "matched_required_skills":
+            skill_result["matched_required_skills"],
+
+        "missing_required_skills":
+            skill_result["missing_required_skills"],
+
         "matched_preferred_skills":
             skill_result["matched_preferred_skills"],
+
         "missing_preferred_skills":
-            skill_result["missing_preferred_skills"]
+            skill_result["missing_preferred_skills"],
+
+        # New fields: detailed NLP matching explanations.
+        "required_skill_match_details":
+            skill_result["required_skill_match_details"],
+
+        "preferred_skill_match_details":
+            skill_result["preferred_skill_match_details"]
     }
 
 
 def generate_match_explanation(result: dict) -> str:
 
-    matched = result["matched_required_skills"]
-    missing = result["missing_required_skills"]
-
     explanation = []
 
-    if matched:
-        explanation.append(
-            "Matching required skills: " + ", ".join(matched)
-        )
+    explanation.append("SKILL MATCHING:")
 
-    if missing:
-        explanation.append(
-            "Missing required skills: " + ", ".join(missing)
-        )
+    for item in result.get("required_skill_match_details", []):
+
+        if item["match_type"] == "missing":
+            explanation.append(
+                f"- {item['required_skill']}: No matching skill found."
+            )
+        else:
+            explanation.append(
+                f"- {item['required_skill']} matched with "
+                f"{item['candidate_skill']} "
+                f"({item['match_type']}, "
+                f"{item['score']}%)."
+            )
+
+    explanation.append(
+        f"\nRequired skill score: "
+        f"{result['required_skill_score']}%"
+    )
+
+    explanation.append(
+        f"Preferred skill score: "
+        f"{result['preferred_skill_score']}%"
+    )
 
     explanation.append(
         f"Experience score: {result['experience_score']}%"
@@ -149,7 +177,12 @@ def generate_match_explanation(result: dict) -> str:
     )
 
     explanation.append(
-        f"Overall calculated match: {result['match_score']}%"
+        f"Project score: {result['project_score']}%"
+    )
+
+    explanation.append(
+        f"\nOverall calculated match: "
+        f"{result['match_score']}%"
     )
 
     return "\n".join(explanation)

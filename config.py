@@ -49,7 +49,7 @@ class Settings:
 
     MAX_PDF_PAGES = 20
 
-    SHORTLIST_THRESHOLD = 75
+    SHORTLIST_THRESHOLD = 70
     MANUAL_REVIEW_THRESHOLD = 40
 
     # Keep automatic rejection disabled by default.
