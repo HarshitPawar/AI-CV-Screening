@@ -1,0 +1,26 @@
+Data Scientist
+
+Role: Data Scientist
+Experience: 3+ years
+Education: Master's degree in Statistics, Mathematics, Computer Science or related discipline preferred.
+
+Required skills:
+- Python, SQL, Pandas and NumPy.
+- Statistics and exploratory data analysis.
+- Machine learning using scikit-learn.
+- Feature engineering and model evaluation.
+- Ability to explain analytical findings.
+
+Preferred skills:
+- XGBoost or other gradient boosting methods.
+- TensorFlow or PyTorch.
+- MLflow and model tracking.
+- Power BI or Tableau.
+
+Responsibilities:
+- Prepare and analyze structured datasets.
+- Build, validate and monitor predictive models.
+- Define evaluation metrics and communicate trade-offs.
+- Work with stakeholders to translate business problems into analytical solutions.
+
+Evaluation focus: statistical reasoning, Python/SQL, modelling experience and measurable project outcomes.

@@ -1,0 +1,16 @@
+streamlit
+python-dotenv
+pydantic
+pydantic-settings
+pandas
+Pillow
+PyMuPDF
+pytesseract
+pdf2image
+opencv-python
+google-genai
+sentence-transformers
+scikit-learn
+numpy
+SQLAlchemy
+python-multipart

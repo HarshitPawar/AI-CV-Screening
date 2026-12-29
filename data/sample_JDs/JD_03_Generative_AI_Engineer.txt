@@ -1,0 +1,27 @@
+Generative AI Engineer
+
+Role: Generative AI Engineer
+Experience: 2+ years in Python development; practical GenAI project experience required.
+Education: Bachelor's degree in Computer Science, IT or related field.
+
+Required skills:
+- Python and API development using FastAPI or Django.
+- Large Language Models and prompt engineering.
+- Retrieval-Augmented Generation (RAG).
+- Embeddings, chunking and vector search.
+- LangChain or comparable orchestration framework.
+
+Preferred skills:
+- LangGraph and tool-calling agents.
+- Gemini or OpenAI API integration.
+- ChromaDB, FAISS or another vector database.
+- Evaluation of retrieval quality and grounded responses.
+- Docker and deployment fundamentals.
+
+Responsibilities:
+- Build LLM-powered applications and RAG pipelines.
+- Integrate tools and external APIs safely.
+- Improve relevance, latency and reliability.
+- Develop testable services and document technical decisions.
+
+Evaluation focus: hands-on RAG implementation, Python engineering and understanding of agent workflows.

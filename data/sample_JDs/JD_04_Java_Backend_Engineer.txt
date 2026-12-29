@@ -1,0 +1,26 @@
+Java Backend Engineer
+
+Role: Java Backend Engineer
+Experience: 4+ years
+Education: Bachelor's degree in Computer Science or Engineering.
+
+Required skills:
+- Java and Spring Boot.
+- REST API and microservices architecture.
+- Hibernate or JPA.
+- MySQL or PostgreSQL.
+- Unit testing with JUnit.
+
+Preferred skills:
+- Apache Kafka.
+- Docker and Kubernetes.
+- AWS or another cloud platform.
+- Distributed systems and observability.
+
+Responsibilities:
+- Build and maintain backend microservices.
+- Design reliable APIs and asynchronous integrations.
+- Optimize database access and service performance.
+- Write automated tests and support production deployments.
+
+Evaluation focus: Java/Spring depth, microservices, databases and production engineering experience.

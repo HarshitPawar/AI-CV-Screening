@@ -1,0 +1,27 @@
+Python Django Backend Developer
+
+Role: Python Django Backend Developer
+Experience: 2+ years
+Education: Bachelor's degree in Computer Science, IT or a related field preferred.
+
+Required skills:
+- Strong Python programming.
+- Django and Django REST Framework.
+- REST API design and implementation.
+- SQL and PostgreSQL or MySQL.
+- Git and debugging.
+
+Preferred skills:
+- Redis and caching.
+- Celery or other background task systems.
+- Docker and cloud deployment.
+- Unit testing with pytest.
+
+Responsibilities:
+- Design, develop and maintain secure REST APIs.
+- Implement authentication, permissions and CRUD workflows.
+- Optimize database queries and API performance.
+- Collaborate with frontend and product teams.
+- Write maintainable code and automated tests.
+
+Evaluation focus: backend API experience, Python/Django depth, database knowledge and practical projects.
